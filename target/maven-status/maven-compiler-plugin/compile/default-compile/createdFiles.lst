@@ -1,0 +1,5 @@
+com/example/prodify/models/Product.class
+com/example/prodify/controllers/ProductsController.class
+com/example/prodify/ProdifyApplication.class
+com/example/prodify/repositories/ProductsRepository.class
+com/example/prodify/services/ProductDto.class
